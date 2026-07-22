@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>女性下肢力線調整課 — Here and Now</title>
+<title>臀型・腿型・足踝 — 女性下肢力線調整課</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif+TC:wght@300;400&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -11,23 +11,16 @@
     --warm-white: #FAF7F2;
     --earth: #8B7355;
     --dark-earth: #4A3B2C;
-    --sage: #7A8C6E;
-    --dusty-rose: #C4906E;
-    --light-sage: #D4DBC8;
+    --rose: #C4906E;
+    --light-rose: #E8C4B0;
     --text: #2C2218;
     --text-light: #7A6D5E;
     --line: #D4C9B8;
+    --blush: #D4A090;
   }
 
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-
-  html {
-    scroll-behavior: smooth;
-  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
 
   body {
     background: var(--warm-white);
@@ -38,7 +31,7 @@
     overflow-x: hidden;
   }
 
-  /* ---- HERO ---- */
+  /* HERO */
   .hero {
     min-height: 100vh;
     display: flex;
@@ -46,32 +39,29 @@
     justify-content: center;
     align-items: center;
     position: relative;
-    padding: 80px 24px 60px;
+    padding: 80px 24px 100px;
     background: var(--cream);
     overflow: hidden;
+    text-align: center;
   }
 
   .hero::before {
     content: '';
     position: absolute;
-    top: -120px;
-    right: -120px;
-    width: 480px;
-    height: 480px;
+    top: -100px; right: -100px;
+    width: 400px; height: 400px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(196,144,110,0.12) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(196,144,110,0.13) 0%, transparent 70%);
     pointer-events: none;
   }
 
   .hero::after {
     content: '';
     position: absolute;
-    bottom: -80px;
-    left: -80px;
-    width: 360px;
-    height: 360px;
+    bottom: -80px; left: -80px;
+    width: 340px; height: 340px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(122,140,110,0.10) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(212,160,144,0.10) 0%, transparent 70%);
     pointer-events: none;
   }
 
@@ -82,79 +72,126 @@
     letter-spacing: 0.35em;
     color: var(--earth);
     text-transform: uppercase;
-    margin-bottom: 32px;
+    margin-bottom: 24px;
     opacity: 0;
     animation: fadeUp 0.9s ease forwards 0.2s;
   }
 
-  .hero-title {
+  .hero-main-title {
     font-family: 'Noto Serif TC', serif;
     font-weight: 300;
-    font-size: clamp(2rem, 6vw, 3.4rem);
-    line-height: 1.5;
-    text-align: center;
+    font-size: clamp(2.2rem, 7vw, 4rem);
+    letter-spacing: 0.15em;
     color: var(--dark-earth);
-    margin-bottom: 28px;
+    line-height: 1.3;
+    margin-bottom: 16px;
     opacity: 0;
-    animation: fadeUp 0.9s ease forwards 0.4s;
+    animation: fadeUp 0.9s ease forwards 0.35s;
   }
 
-  .hero-title span {
-    display: block;
-    font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
-    font-size: clamp(1rem, 3vw, 1.4rem);
-    color: var(--earth);
-    letter-spacing: 0.1em;
-    margin-top: 10px;
+  .hero-main-title span {
+    color: var(--rose);
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    color: var(--text-light);
+    margin-bottom: 36px;
+    opacity: 0;
+    animation: fadeUp 0.9s ease forwards 0.5s;
+  }
+
+  .hero-quote {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(1.1rem, 3.5vw, 1.6rem);
+    color: var(--dark-earth);
+    margin-bottom: 8px;
+    opacity: 0;
+    animation: fadeUp 0.9s ease forwards 0.65s;
+  }
+
+  .hero-quote em {
+    color: var(--rose);
+    font-style: normal;
   }
 
   .hero-divider {
-    width: 60px;
-    height: 1px;
-    background: var(--earth);
-    margin: 0 auto 32px;
+    width: 50px; height: 1px;
+    background: var(--rose);
+    margin: 28px auto;
     opacity: 0;
-    animation: fadeUp 0.9s ease forwards 0.6s;
+    animation: fadeUp 0.9s ease forwards 0.75s;
+  }
+
+  .pain-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 36px;
+    opacity: 0;
+    animation: fadeUp 0.9s ease forwards 0.85s;
+  }
+
+  .pain-list li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    color: var(--text-light);
+  }
+
+  .pain-list li::before {
+    content: '✕';
+    color: var(--rose);
+    font-size: 0.75rem;
+    width: 20px; height: 20px;
+    border: 1px solid var(--rose);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    line-height: 1;
+    padding-top: 1px;
   }
 
   .hero-date-badge {
     display: inline-flex;
     flex-direction: column;
     align-items: center;
-    gap: 4px;
+    gap: 6px;
     border: 1px solid var(--line);
-    padding: 20px 40px;
-    background: rgba(255,255,255,0.6);
+    padding: 22px 44px;
+    background: rgba(255,255,255,0.65);
     backdrop-filter: blur(4px);
     opacity: 0;
-    animation: fadeUp 0.9s ease forwards 0.8s;
+    animation: fadeUp 0.9s ease forwards 1s;
   }
 
   .hero-date-badge .dates {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
     letter-spacing: 0.08em;
     color: var(--dark-earth);
   }
 
   .hero-date-badge .time {
-    font-size: 0.78rem;
-    letter-spacing: 0.2em;
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
     color: var(--text-light);
   }
 
   .scroll-hint {
     position: absolute;
-    bottom: 36px;
-    left: 50%;
+    bottom: 36px; left: 50%;
     transform: translateX(-50%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
+    display: flex; flex-direction: column;
+    align-items: center; gap: 8px;
     opacity: 0;
-    animation: fadeIn 1s ease forwards 1.4s;
+    animation: fadeIn 1s ease forwards 1.5s;
   }
 
   .scroll-hint span {
@@ -165,15 +202,18 @@
   }
 
   .scroll-line {
-    width: 1px;
-    height: 40px;
+    width: 1px; height: 40px;
     background: linear-gradient(to bottom, var(--earth), transparent);
     animation: scrollPulse 2s ease-in-out infinite;
   }
 
-  /* ---- SECTION BASE ---- */
-  section {
+  /* PROBLEM SECTION */
+  .problem-section {
     padding: 80px 24px;
+    background: var(--warm-white);
+  }
+
+  .problem-inner {
     max-width: 700px;
     margin: 0 auto;
   }
@@ -193,8 +233,7 @@
 
   .section-label::after {
     content: '';
-    flex: 1;
-    height: 1px;
+    flex: 1; height: 1px;
     background: var(--line);
     max-width: 80px;
   }
@@ -203,20 +242,98 @@
     font-weight: 300;
     font-size: 1.5rem;
     color: var(--dark-earth);
-    margin-bottom: 28px;
+    margin-bottom: 20px;
     line-height: 1.6;
   }
 
-  /* ---- INFO GRID ---- */
-  .info-section {
-    padding: 60px 24px;
+  .problem-text {
+    font-size: 0.93rem;
+    color: var(--text-light);
+    line-height: 2;
+    margin-bottom: 16px;
+  }
+
+  .problem-text em {
+    color: var(--rose);
+    font-style: normal;
+    font-weight: 400;
+  }
+
+  /* BODY TYPE GRID */
+  .bodytype-section {
+    padding: 80px 24px;
     background: var(--cream);
   }
 
-  .info-inner {
-    max-width: 700px;
-    margin: 0 auto;
+  .bodytype-inner { max-width: 700px; margin: 0 auto; }
+
+  .bodytype-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 40px;
   }
+
+  @media (max-width: 500px) {
+    .bodytype-grid { grid-template-columns: 1fr; }
+  }
+
+  .bodytype-card {
+    background: var(--warm-white);
+    padding: 28px 24px;
+    position: relative;
+  }
+
+  .bodytype-card-title {
+    display: inline-block;
+    background: var(--earth);
+    color: #fff;
+    font-size: 0.78rem;
+    letter-spacing: 0.25em;
+    padding: 5px 18px;
+    margin-bottom: 24px;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .bodytype-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .bodytype-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .bodytype-item-name {
+    font-size: 0.88rem;
+    font-weight: 400;
+    color: var(--dark-earth);
+    letter-spacing: 0.05em;
+  }
+
+  .bodytype-item-desc {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    line-height: 1.6;
+  }
+
+  .bodytype-divider {
+    width: 100%;
+    height: 1px;
+    background: var(--line);
+    margin: 8px 0;
+  }
+
+  /* INFO */
+  .info-section {
+    padding: 60px 24px;
+    background: var(--warm-white);
+  }
+
+  .info-inner { max-width: 700px; margin: 0 auto; }
 
   .info-grid {
     display: grid;
@@ -226,13 +343,11 @@
   }
 
   @media (max-width: 560px) {
-    .info-grid {
-      grid-template-columns: 1fr;
-    }
+    .info-grid { grid-template-columns: 1fr; }
   }
 
   .info-card {
-    background: var(--warm-white);
+    background: var(--cream);
     padding: 32px 28px;
     position: relative;
     overflow: hidden;
@@ -241,23 +356,15 @@
   .info-card::before {
     content: '';
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 3px;
-    height: 0;
-    background: var(--earth);
+    top: 0; left: 0;
+    width: 3px; height: 0;
+    background: var(--rose);
     transition: height 0.4s ease;
   }
 
-  .info-card:hover::before {
-    height: 100%;
-  }
+  .info-card:hover::before { height: 100%; }
 
-  .info-card-icon {
-    font-size: 1.1rem;
-    margin-bottom: 12px;
-    display: block;
-  }
+  .info-card-icon { font-size: 1.1rem; margin-bottom: 12px; display: block; }
 
   .info-card-label {
     font-size: 0.72rem;
@@ -280,24 +387,28 @@
     font-weight: 300;
     color: var(--dark-earth);
     font-family: 'Cormorant Garamond', serif;
-    letter-spacing: 0.02em;
   }
 
-  /* ---- CONTENT SECTION ---- */
+  /* COURSE CONTENT */
+  .content-section {
+    padding: 80px 24px;
+    background: var(--cream);
+  }
+
+  .content-inner { max-width: 700px; margin: 0 auto; }
+
   .content-body {
-    font-size: 0.95rem;
+    font-size: 0.93rem;
     color: var(--text-light);
     line-height: 2;
   }
 
-  .content-body p {
-    margin-bottom: 20px;
-  }
+  .content-body p { margin-bottom: 20px; }
 
   .highlight-block {
-    border-left: 2px solid var(--dusty-rose);
+    border-left: 2px solid var(--rose);
     padding: 20px 24px;
-    margin: 32px 0;
+    margin: 28px 0;
     background: rgba(196,144,110,0.05);
   }
 
@@ -308,72 +419,60 @@
     font-size: 0.93rem;
   }
 
-  /* ---- GIFTS ---- */
+  /* GIFTS */
   .gifts-section {
     background: var(--dark-earth);
     padding: 80px 24px;
-    color: var(--cream);
   }
 
-  .gifts-inner {
-    max-width: 700px;
-    margin: 0 auto;
-  }
+  .gifts-inner { max-width: 700px; margin: 0 auto; }
 
-  .gifts-section .section-label {
-    color: var(--light-sage);
-  }
-
-  .gifts-section .section-label::after {
-    background: rgba(212,219,200,0.3);
-  }
-
-  .gifts-section .section-title {
-    color: var(--cream);
-  }
+  .gifts-section .section-label { color: rgba(212,193,176,0.7); }
+  .gifts-section .section-label::after { background: rgba(212,193,176,0.2); }
+  .gifts-section .section-title { color: var(--cream); }
 
   .gifts-list {
     list-style: none;
     margin-top: 36px;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 12px;
   }
 
   .gifts-list li {
     display: flex;
     align-items: center;
     gap: 20px;
-    padding: 20px 24px;
-    border: 1px solid rgba(212,219,200,0.15);
-    font-size: 0.93rem;
+    padding: 18px 24px;
+    border: 1px solid rgba(212,193,176,0.15);
+    font-size: 0.92rem;
     color: rgba(245,240,232,0.85);
-    transition: background 0.3s ease;
+    transition: background 0.3s;
   }
 
-  .gifts-list li:hover {
-    background: rgba(255,255,255,0.04);
-  }
+  .gifts-list li:hover { background: rgba(255,255,255,0.04); }
 
-  .gifts-list .gift-num {
+  .gift-num {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 1.6rem;
-    color: var(--dusty-rose);
-    min-width: 32px;
+    font-size: 1.5rem;
+    color: var(--rose);
+    min-width: 28px;
     line-height: 1;
   }
 
   .gifts-note {
-    margin-top: 28px;
+    margin-top: 24px;
     font-size: 0.8rem;
-    color: rgba(212,219,200,0.55);
-    letter-spacing: 0.05em;
+    color: rgba(212,193,176,0.45);
     text-align: right;
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
   }
 
-  /* ---- AFTER CLASS ---- */
+  /* AFTER */
+  .after-section { padding: 80px 24px; }
+  .after-inner { max-width: 700px; margin: 0 auto; }
+
   .after-card {
     border: 1px solid var(--line);
     padding: 36px 32px;
@@ -385,8 +484,7 @@
   .after-card::before {
     content: '✦';
     position: absolute;
-    top: -12px;
-    left: 32px;
+    top: -12px; left: 32px;
     background: var(--warm-white);
     padding: 0 8px;
     color: var(--earth);
@@ -399,7 +497,7 @@
     line-height: 2;
   }
 
-  /* ---- CTA ---- */
+  /* CTA */
   .cta-section {
     text-align: center;
     padding: 100px 24px;
@@ -411,11 +509,9 @@
   .cta-section::before {
     content: '';
     position: absolute;
-    top: 50%;
-    left: 50%;
+    top: 50%; left: 50%;
     transform: translate(-50%, -50%);
-    width: 500px;
-    height: 500px;
+    width: 500px; height: 500px;
     border-radius: 50%;
     background: radial-gradient(circle, rgba(196,144,110,0.08) 0%, transparent 70%);
     pointer-events: none;
@@ -428,7 +524,6 @@
     color: var(--dark-earth);
     line-height: 1;
     margin: 20px 0 8px;
-    letter-spacing: -0.02em;
   }
 
   .price-sub {
@@ -448,15 +543,11 @@
     font-size: 0.88rem;
     letter-spacing: 0.25em;
     text-decoration: none;
-    border: none;
-    cursor: pointer;
     transition: background 0.3s ease, transform 0.2s ease;
-    position: relative;
-    z-index: 1;
   }
 
   .cta-btn:hover {
-    background: var(--earth);
+    background: var(--rose);
     transform: translateY(-2px);
   }
 
@@ -468,35 +559,19 @@
     font-family: 'Cormorant Garamond', serif;
   }
 
-  /* ---- LOCATION ---- */
-  .location-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 0.8rem;
-    letter-spacing: 0.12em;
-    color: var(--sage);
-    margin-top: 16px;
-  }
-
-  .location-tag::before {
-    content: '◎';
-    font-size: 0.7rem;
-  }
-
-  /* ---- FOOTER ---- */
+  /* FOOTER */
   footer {
     padding: 36px 24px;
     text-align: center;
     background: var(--dark-earth);
-    color: rgba(212,219,200,0.4);
+    color: rgba(212,193,176,0.35);
     font-size: 0.72rem;
     letter-spacing: 0.2em;
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
   }
 
-  /* ---- ANIMATIONS ---- */
+  /* ANIMATIONS */
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(24px); }
     to   { opacity: 1; transform: translateY(0); }
@@ -512,92 +587,147 @@
     50% { opacity: 1; }
   }
 
-  /* ---- REVEAL ON SCROLL ---- */
   .reveal {
     opacity: 0;
     transform: translateY(30px);
     transition: opacity 0.8s ease, transform 0.8s ease;
   }
 
-  .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-
+  .reveal.visible { opacity: 1; transform: translateY(0); }
   .reveal-delay-1 { transition-delay: 0.1s; }
   .reveal-delay-2 { transition-delay: 0.2s; }
   .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
 </style>
 </head>
 <body>
 
 <!-- HERO -->
-<section class="hero" style="max-width:none; padding:80px 24px 100px;">
-  <p class="hero-label">Here and Now Studio · 2025 Summer</p>
-  <h1 class="hero-title">
-    女性下肢力線調整課
-    <span>Female Lower Body Alignment Workshop</span>
-  </h1>
+<div class="hero">
+  <p class="hero-label">Here and Now Studio · 2026 Autumn · 主題性工作坊</p>
+  <h1 class="hero-main-title">臀型・腿型・<span>足踝</span></h1>
+  <p class="hero-subtitle">專屬女性的下肢力線調整課</p>
   <div class="hero-divider"></div>
+  <p class="hero-quote">"千里之行始於<em>足下</em>"</p>
+  <ul class="pain-list">
+    <li>站不穩</li>
+    <li>走不多</li>
+    <li>走久腰酸膝疼</li>
+  </ul>
   <div class="hero-date-badge">
-    <span class="dates">7月12日 — 8月9日</span>
-    <span class="time">每週日　11:00 – 12:30</span>
+    <span class="dates">10/4・10/11・10/18・10/25・11/1</span>
+    <span class="time">每週日　11:00 – 12:30　台北市（待公告）</span>
   </div>
   <div class="scroll-hint">
     <span>scroll</span>
     <div class="scroll-line"></div>
   </div>
-</section>
+</div>
 
-<!-- INFO GRID -->
+<!-- PROBLEM -->
+<div class="problem-section">
+  <div class="problem-inner">
+    <p class="section-label reveal">關於下肢力線</p>
+    <h2 class="section-title reveal">不只影響體態，<br>更影響你的每一步</h2>
+    <p class="problem-text reveal">下肢力線問題，不只影響體態，更會讓身體代償、關節受力不均。</p>
+    <p class="problem-text reveal">透過調整，讓妳<em>走得穩、走得久、走得輕鬆自在！</em></p>
+  </div>
+</div>
+
+<!-- BODY TYPE -->
+<div class="bodytype-section">
+  <div class="bodytype-inner">
+    <p class="section-label reveal">常見問題類型</p>
+    <h2 class="section-title reveal">你是哪一種？</h2>
+    <div class="bodytype-grid">
+      <div class="bodytype-card reveal reveal-delay-1">
+        <div class="bodytype-card-title">臀　型</div>
+        <div class="bodytype-items">
+          <div class="bodytype-item">
+            <span class="bodytype-item-name">假胯寬</span>
+            <span class="bodytype-item-desc">外側脂肪囤積，視覺上臀寬</span>
+          </div>
+          <div class="bodytype-divider"></div>
+          <div class="bodytype-item">
+            <span class="bodytype-item-name">臀凹陷</span>
+            <span class="bodytype-item-desc">臀部兩側凹陷，線條不圓順</span>
+          </div>
+          <div class="bodytype-divider"></div>
+          <div class="bodytype-item">
+            <span class="bodytype-item-name">骨盆上口寬</span>
+            <span class="bodytype-item-desc">骨盆上緣開，形成蝴蝶臀</span>
+          </div>
+        </div>
+      </div>
+      <div class="bodytype-card reveal reveal-delay-2">
+        <div class="bodytype-card-title">足　踝</div>
+        <div class="bodytype-items">
+          <div class="bodytype-item">
+            <span class="bodytype-item-name">扁平足</span>
+            <span class="bodytype-item-desc">足弓塌陷</span>
+          </div>
+          <div class="bodytype-divider"></div>
+          <div class="bodytype-item">
+            <span class="bodytype-item-name">足弓塌陷</span>
+            <span class="bodytype-item-desc">內側足弓降低</span>
+          </div>
+          <div class="bodytype-divider"></div>
+          <div class="bodytype-item">
+            <span class="bodytype-item-name">高足弓</span>
+            <span class="bodytype-item-desc">無減震功能</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INFO -->
 <div class="info-section">
   <div class="info-inner">
     <p class="section-label reveal">課程資訊</p>
     <div class="info-grid">
-      <div class="info-card reveal reveal-delay-1">
+      <div class="info-card reveal reveal-delay-1" style="grid-column:1/-1;">
         <span class="info-card-icon">📍</span>
         <p class="info-card-label">上課地點</p>
-        <p class="info-card-content">
-          捷運西門站附近<br>
-          <span style="font-size:0.8rem; color:var(--text-light);">步行約 1 分鐘</span>
-        </p>
+        <p class="info-card-content">台北市（待公告）</p>
       </div>
-      <div class="info-card reveal reveal-delay-2">
+      <div class="info-card reveal reveal-delay-2" style="grid-column:1/-1;">
         <span class="info-card-icon">🗓</span>
         <p class="info-card-label">上課時間</p>
         <p class="info-card-content">
-          7/12、7/19、7/26<br>
-          8/2、8/9<br>
-          <span style="font-size:0.8rem; color:var(--text-light);">每週日 11:00–12:30</span>
+          10/4、10/11、10/18、10/25、11/1<br>
+          <span style="font-size:0.8rem;color:var(--text-light);">每週日 11:00–12:30</span>
         </p>
       </div>
-      <div class="info-card reveal reveal-delay-3" style="grid-column: 1 / -1; text-align:center;">
+      <div class="info-card reveal reveal-delay-3" style="grid-column:1/-1; text-align:center;">
         <span class="info-card-icon">✦</span>
         <p class="info-card-label">課程費用</p>
         <p class="info-card-content">
-          <strong>NT$12,600</strong>
+          <strong>NT$12,800</strong><br>
+          <span style="font-size:0.8rem;color:var(--rose);">8/31 前報名早鳥優惠</span><br>
+          <span style="font-size:0.8rem;color:var(--text-light);">9月起恢復原價 NT$14,800</span>
         </p>
       </div>
     </div>
-    <p class="location-tag reveal" style="margin-top:24px; justify-content:flex-end; font-size:0.78rem; color:var(--text-light); font-style:italic;">
-      本課程會安排分組練習，I 人歡迎攜伴同行 ☺️
-    </p>
   </div>
 </div>
 
 <!-- COURSE CONTENT -->
-<section>
-  <p class="section-label reveal">課程理念</p>
-  <h2 class="section-title reveal">不只是外型，<br>從底層力線開始重塑</h2>
-  <div class="content-body">
-    <p class="reveal">這堂課不會只停留在「表面臀腿型」的修飾，而是會從底層力線開始調整。</p>
-    <p class="reveal">我們會先從足踝、坐骨與下肢承重邏輯建立開始，重新整理整體排列與發力模式。</p>
-    <div class="highlight-block reveal">
-      <p>現在市面上很多臀腿矯正課程，大多是針對「現象」處理——臀凹陷就一直做外展訓練，但外展做越多，雖然臀部變大，卻可能讓股骨越外旋、骨盆上口越開，甚至讓整體力線更失衡。</p>
+<div class="content-section">
+  <div class="content-inner">
+    <p class="section-label reveal">課程理念</p>
+    <h2 class="section-title reveal">從底層力線，<br>重新調整臀腿與足踝</h2>
+    <div class="content-body">
+      <p class="reveal">這堂課不會只停留在「表面臀腿型」的修飾，而是會從底層力線開始調整。</p>
+      <p class="reveal">我們會先從足踝、坐骨與下肢承重邏輯建立開始，重新整理整體排列與發力模式。</p>
+      <div class="highlight-block reveal">
+        <p>現在市面上很多臀腿矯正課程，大多是針對「現象」處理——臀凹陷就一直做外展訓練，但外展做越多，雖然臀部變大，卻可能讓股骨越外旋、骨盆上口越開，甚至讓整體力線更失衡。</p>
+      </div>
+      <p class="reveal">這次課程會帶大家理解真正的「底層邏輯」，從根本進入臀腿與下肢力線調整。</p>
     </div>
-    <p class="reveal">這次課程會帶大家理解真正的「底層邏輯」，從根本進入臀腿與下肢力線調整。</p>
   </div>
-</section>
+</div>
 
 <!-- GIFTS -->
 <div class="gifts-section">
@@ -605,58 +735,49 @@
     <p class="section-label reveal">課程附贈</p>
     <h2 class="section-title reveal">隨課附贈器材組</h2>
     <ul class="gifts-list">
-      <li class="reveal reveal-delay-1">
-        <span class="gift-num">01</span>
-        <span>筋膜磚</span>
-      </li>
-      <li class="reveal reveal-delay-2">
-        <span class="gift-num">02</span>
-        <span>瑜珈彈力帶</span>
-      </li>
-      <li class="reveal reveal-delay-3">
-        <span class="gift-num">03</span>
-        <span>足控板</span>
-      </li>
+      <li class="reveal reveal-delay-1"><span class="gift-num">01</span><span>筋膜磚</span></li>
+      <li class="reveal reveal-delay-2"><span class="gift-num">02</span><span>瑜珈彈力帶</span></li>
+      <li class="reveal reveal-delay-3"><span class="gift-num">03</span><span>足控板</span></li>
+      <li class="reveal reveal-delay-4"><span class="gift-num">04</span><span>筋膜球</span></li>
     </ul>
     <p class="gifts-note">總價值約 NT$1,600</p>
   </div>
 </div>
 
-<!-- AFTER CLASS -->
-<section>
-  <p class="section-label reveal">課後資料</p>
-  <h2 class="section-title reveal">課程簡報，帶回家複習</h2>
-  <div class="after-card reveal">
-    <p>課後填寫回饋表單，即會贈送完整課程簡報。</p>
-    <p style="margin-top:14px;">因場地沒有投影機，現場以實作為主、理論為輔——但我們依然會提供完整簡報，方便回家複習與整理觀念✨</p>
+<!-- AFTER -->
+<div class="after-section">
+  <div class="after-inner">
+    <p class="section-label reveal">課後資料</p>
+    <h2 class="section-title reveal">課程簡報，帶回家複習</h2>
+    <div class="after-card reveal">
+      <p>課後填寫回饋表單，即會贈送完整課程簡報。</p>
+      <p style="margin-top:14px;">現場以實作為主、理論為輔，課後提供完整簡報，方便回家複習與整理觀念✨</p>
+    </div>
   </div>
-</section>
+</div>
 
 <!-- CTA -->
 <div class="cta-section">
   <p class="section-label reveal" style="justify-content:center;">立即報名</p>
-  <div class="price-display reveal">12,600</div>
-  <p class="price-sub reveal">NT$ · 五堂完整課程</p>
-  <a href="https://forms.gle/7wUDu7EvQDCCex6W6" target="_blank" class="cta-btn reveal">我要報名</a>
+  <div class="price-display reveal">12,800</div>
+  <p class="price-sub reveal">NT$ · 早鳥優惠（8/31 前）</p>
+  <p class="reveal" style="font-size:0.85rem; color:var(--text-light); margin-bottom:40px; font-family:'Cormorant Garamond',serif; font-style:italic;">9月起恢復原價 NT$14,800</p>
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLScxfQfcZQL4nXt2Y_XARLKbtVCz_d12L8pLc8Wypubt8FbIkA/viewform?usp=publish-editor" target="_blank" class="cta-btn reveal">我要報名</a>
   <p class="cta-note reveal">報名後將以訊息確認上課地點與細節</p>
 </div>
 
 <!-- FOOTER -->
 <footer>
-  Here and Now Studio &ensp;·&ensp; 女性下肢力線調整課 &ensp;·&ensp; 2025 Summer
+  Here and Now Studio &ensp;·&ensp; 臀型・腿型・足踝 女性下肢力線調整課 &ensp;·&ensp; 2026 Autumn
 </footer>
 
 <script>
-  // Scroll reveal
   const revealEls = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-      }
+      if (e.isIntersecting) e.target.classList.add('visible');
     });
   }, { threshold: 0.12 });
-
   revealEls.forEach(el => observer.observe(el));
 </script>
 </body>
